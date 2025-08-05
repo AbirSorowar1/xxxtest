@@ -1,0 +1,10 @@
+pandas
+numpy
+torch
+prophet
+statsmodels
+scikit-learn
+streamlit
+plotly
+reportlab
+openpyxl
